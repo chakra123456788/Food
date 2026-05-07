@@ -365,7 +365,7 @@ app.post("/reclog", async (req, res) => {
 //catering
 
 
-app.get("/resturnats",(req,res) =>{
+app.get("/resturanats",(req,res) =>{
      app.render("resturants.ejs");
 });
 
